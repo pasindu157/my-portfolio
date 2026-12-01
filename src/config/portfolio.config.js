@@ -39,6 +39,12 @@ export const PERSONAL = {
 
   // Your LinkedIn profile URL
   linkedin: "https://www.linkedin.com/in/pasindu-herath-077697250/",
+
+  // Your Instagram profile URL
+  instagram: "https://instagram.com/yourusername",
+
+  // Your Facebook profile URL
+  facebook: "https://facebook.com/yourusername",
 };
 
 // ─────────────────────────────────────────────────────────────

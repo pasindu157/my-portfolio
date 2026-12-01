@@ -28,6 +28,8 @@ export const PROFILE = {
   email:    PERSONAL.email,
   github:   PERSONAL.github,
   linkedin: PERSONAL.linkedin,
+  instagram: PERSONAL.instagram,
+  facebook: PERSONAL.facebook,
   stats:    HERO_STATS,
 };
 
