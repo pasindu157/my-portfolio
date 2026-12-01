@@ -118,7 +118,7 @@ export const PROJECTS = [
     previewType: "hotel",
 
     // ── Displayed labels ──
-    title: "LuxeStay — Hotel Booking UI Demo",
+    title: "Grand Azure — Hotel Booking UI Demo",
     category: "Frontend Demo · React UI",
 
     // Short description on the card
@@ -127,10 +127,10 @@ export const PROJECTS = [
 
     // Full description shown inside the case study modal
     fullDesc:
-      "LuxeStay is a frontend demonstration project focused on hospitality UI/UX. It showcases room filtering, interactive booking steps, and a simulated property overview interface built purely on the client side with static/mock data — no backend, database, or ML involved.",
+      "Grand Azure is a frontend demonstration project focused on hospitality UI/UX. It showcases room filtering, interactive booking steps, and a simulated property overview interface built purely on the client side with static/mock data — no backend, database, or ML involved.",
 
     // Tech stack tags (what you actually used)
-    tech: ["React", "JavaScript", "Tailwind CSS", "Framer Motion"],
+    tech: ["React", "JavaScript", "Tailwind CSS"],
 
     // 3 small metric boxes on the card
     metrics: [
@@ -148,8 +148,8 @@ export const PROJECTS = [
     ],
 
     // ── Links ──
-    githubUrl: "https://github.com/yourusername/hotel-app", // ← your real repo
-    liveUrl: "https://your-hotel-demo.vercel.app", // ← live URL or '#contact'
+    githubUrl: "https://github.com/pasindu157/demo-hotel-app.git", // ← your real repo
+    liveUrl: "https://pasindu157.github.io/demo-hotel-app/", // ← live URL or '#contact'
 
     // ── Filter tag — which tab this project appears under ──
     // Options: 'Frontend' | 'Full-Stack' | 'Data Science' | 'ML / AI' | 'Mobile' | 'Other'
@@ -165,14 +165,14 @@ export const PROJECTS = [
     id: "restaurant-app",
     previewType: "restaurant",
 
-    title: "Savoria — Restaurant Menu & Ordering Demo",
+    title: "Ceylon Hearth — Restaurant Menu & Ordering Demo",
     category: "Frontend Demo · Interactive UI",
 
     shortDesc:
       "A frontend-only digital dining and menu ordering demo featuring interactive dish filtering, cart state management, and table booking UI.",
 
     fullDesc:
-      "Savoria is a client-side restaurant web app demo designed around smooth food discovery and ordering UX. Users can browse categorized menus, manage a live client-side cart, and preview table reservation forms — using mock data with no backend, database, or ML.",
+      "Ceylon Hearth is a client-side restaurant web app demo designed around smooth food discovery and ordering UX. Users can browse categorized menus, manage a live client-side cart, and preview table reservation forms — using mock data with no backend, database, or ML.",
 
     tech: ["React", "JavaScript", "Tailwind CSS", "Client State"],
 
@@ -189,8 +189,8 @@ export const PROJECTS = [
       "Pure frontend demo using static mock data — no backend or database",
     ],
 
-    githubUrl: "https://github.com/yourusername/restaurant-app",
-    liveUrl: "https://your-restaurant-demo.vercel.app",
+    githubUrl: "https://github.com/pasindu157/restaurant-app.git",
+    liveUrl: "https://pasindu157.github.io/restaurant-app/",
 
     // ── Filter tag ──
     filterTag: "Frontend",
@@ -204,14 +204,14 @@ export const PROJECTS = [
     id: "gym-app",
     previewType: "gym",
 
-    title: "PulseFit — Gym & Fitness UI Demo",
+    title: "Iron Peak — Gym & Fitness UI Demo",
     category: "Frontend Demo · Fitness UI",
 
     shortDesc:
       "A frontend-only fitness club and workout interface demo featuring class schedules, workout plan cards, and membership tier layouts.",
 
     fullDesc:
-      "PulseFit is a frontend demonstration project for a modern fitness brand. It highlights workout split cards, class timetable views, and interactive membership plan comparisons built entirely on the frontend with mock data — no backend, database, or ML.",
+      "Iron Peak is a frontend demonstration project for a modern fitness brand. It highlights workout split cards, class timetable views, and interactive membership plan comparisons built entirely on the frontend with mock data — no backend, database, or ML.",
 
     tech: ["React", "JavaScript", "Tailwind CSS", "UI Animations"],
 
@@ -228,8 +228,8 @@ export const PROJECTS = [
       "Pure frontend demo using static mock data — no backend or database",
     ],
 
-    githubUrl: "https://github.com/yourusername/gym-app",
-    liveUrl: "https://your-gym-demo.vercel.app",
+    githubUrl: "https://github.com/pasindu157/demo-Fitness-app.git",
+    liveUrl: "https://pasindu157.github.io/demo-Fitness-app/",
 
     // ── Filter tag ──
     filterTag: "Frontend",
@@ -279,9 +279,9 @@ export const SKILLS = [
     color: "indigo",
     items: [
       { name: "Python (Pandas, NumPy)", level: 55 },
-      { name: "Statistics & Probability", level: 60 },
-      { name: "Data Visualization", level: 65 },
-      { name: "Machine Learning Fundamentals", level: 70 },
+      { name: "Statistics & Probability", level: 40 },
+      { name: "Data Visualization", level: 45 },
+      { name: "Machine Learning Fundamentals", level: 55 },
     ],
   },
   {
@@ -289,8 +289,8 @@ export const SKILLS = [
     color: "emerald",
     items: [
       { name: "Responsive UI & Accessibility", level: 88 },
-      { name: "Framer Motion & Animations", level: 65 },
-      { name: "Three.js / WebGL Basics", level: 45 },
+      { name: "Framer Motion & Animations", level: 50 },
+      { name: "Three.js / WebGL Basics", level: 30 },
       { name: "Vite, ESLint & Dev Tooling", level: 80 },
     ],
   },
