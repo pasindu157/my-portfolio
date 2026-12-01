@@ -41,10 +41,10 @@ export const PERSONAL = {
   linkedin: "https://www.linkedin.com/in/pasindu-herath-077697250/",
 
   // Your Instagram profile URL
-  instagram: "https://instagram.com/yourusername",
+  instagram: "https://instagram.com/nexoradigitalway",
 
   // Your Facebook profile URL
-  facebook: "https://facebook.com/yourusername",
+  facebook: "https://web.facebook.com/profile.php?id=61597185742846",
 };
 
 // ─────────────────────────────────────────────────────────────
